@@ -13,7 +13,7 @@ I believe in writing clean, efficient code and building applications that make a
 <h1></h1>
 
 ### Get In Touch
-[Email](mailto:michaelmgikunda@gmail.com) | [LinkedIn](https://www.linkedin.com/in/michaelgikunda/) | [Resume](https://drive.google.com/file/d/1Qc2ISadGKoYIMxwKwuTlnEws2NIzTBj1/view?usp=sharing)
+[Email](mailto:michaelmgikunda@gmail.com) | [LinkedIn](https://www.linkedin.com/in/michaelgikunda/) | [Resume](https://drive.google.com/file/d/1K7FLnID6dkv9-vaUZ_CwVH6_j2ETBttM/view?usp=drive_link)
 |--- |--- |---
 
 <h1></h1>
